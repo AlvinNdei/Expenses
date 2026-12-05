@@ -11,14 +11,18 @@ while True:
 
     choice =input("Choose an option: ")
     if choice=="1":
-      expenses.append(float(input("Enter your expense: ")))
-      print(expenses)
-      balance=income-expenses[0]
-      print(f"balance:  {balance}")
+        def add():
+            expenses.append(float(input("Enter expense: ")))
+            return expenses
+        add()
+        def balance():
+            balance=income - expenses[0]
+            return balance
+        balance()
     elif choice=="2":
-          print(expenses)
+        pass
     elif choice =="3":
-        print(expenses)
+        pass
     elif choice=="4":
         pass
     elif choice=="5":
