@@ -18,15 +18,16 @@ while True:
         def exp():
             print(expenses)
             return exp
-        def balance():
-            balance=income - expenses[0]
+        def bal():
+            balance=income - sum(expenses)
             return balance
-        balance()
     elif choice=="2":
         try:
+            print("Your expenses are as follows: ")
             exp()
         except NameError:
             print("Expenses not available")
+        print(f"Your balance is: {bal()}")
     elif choice =="3":
         pass
     elif choice=="4":
