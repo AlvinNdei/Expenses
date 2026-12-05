@@ -1,0 +1,10 @@
+1. adding an expense to the expense list(list. Append)
+   P- after appending in the if statement you cannot view the list in the elseif statement
+2. view the expense list(print the list)
+   P-local storage from the first if statement
+3. view the total spending(print the expense list)
+4. check the remaining balance(income minus the expense) 
+
+
+
+5. exit the application
