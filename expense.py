@@ -15,12 +15,18 @@ while True:
             expenses.append(float(input("Enter expense: ")))
             return expenses
         add()
+        def exp():
+            print(expenses)
+            return exp
         def balance():
             balance=income - expenses[0]
             return balance
         balance()
     elif choice=="2":
-        pass
+        try:
+            exp()
+        except NameError:
+            print("Expenses not available")
     elif choice =="3":
         pass
     elif choice=="4":
