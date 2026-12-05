@@ -11,9 +11,9 @@ while True:
 
     choice =input("Choose an option: ")
     if choice=="1":
-      pass
+      expenses.append(input("Enter your expense"))
     elif choice=="2":
-        pass
+          print(expenses)
     elif choice =="3":
         pass
     elif choice=="4":
