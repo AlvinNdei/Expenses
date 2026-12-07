@@ -31,7 +31,11 @@ while True:
     elif choice =="3":
         pass
     elif choice=="4":
-        pass
+        try:
+            balance=income-sum(expenses)
+        except NameError:
+            print(f"Your balance is: {balance}")
+        print(f"Your balance is: {balance}")
     elif choice=="5":
         print("Thank you for using Expense Tracker!")
         break
