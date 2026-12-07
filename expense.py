@@ -1,6 +1,7 @@
 income =float(input("Enter your monthly income (Ksh): "))
 
 expenses=[]
+balance=income - sum(expenses)
 while True:
     print("\n==== EXPENSE TRACKER ====")
     print("1. Add expense")
@@ -29,7 +30,14 @@ while True:
             print("Expenses not available")
         print(f"Your balance is: {bal()}")
     elif choice =="3":
-        pass
+        if not expenses:
+            print("You have no expenses!")
+            print(f"Your balance is: {balance}")
+        else:
+            print(f"Your spendings are as follows: {expenses}")
+            total=sum(expenses)
+            print(f"Total: {total}")
+            print(f"Your balance is: {bal()}")
     elif choice=="4":
         try:
             balance=income-sum(expenses)
