@@ -1,7 +1,6 @@
 income =float(input("Enter your monthly income (Ksh): "))
 
 expenses=[]
-balance=income - sum(expenses)
 while True:
     print("\n==== EXPENSE TRACKER ====")
     print("1. Add expense")
@@ -12,6 +11,10 @@ while True:
 
     choice =input("Choose an option: ")
     if choice=="1":
+        total=sum(expenses)
+        while total>income:
+            print("Expenses exceed your income")
+            break
         def add():
             expenses.append(float(input("Enter expense: ")))
             return expenses
