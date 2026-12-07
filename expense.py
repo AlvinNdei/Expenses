@@ -11,10 +11,6 @@ while True:
 
     choice =input("Choose an option: ")
     if choice=="1":
-        total=sum(expenses)
-        while total>income:
-            print("Expenses exceed your income")
-            break
         def add():
             expenses.append(float(input("Enter expense: ")))
             return expenses
