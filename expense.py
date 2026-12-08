@@ -22,12 +22,11 @@ while True:
             balance=income - sum(expenses)
             return balance
     elif choice=="2":
-        try:
+        if not expenses:
+            print("Expenses not available")
+        else:
             print("Your expenses are as follows: ")
             exp()
-        except NameError:
-            print("Expenses not available")
-        print(f"Your balance is: {balance}")
     elif choice =="3":
         if not expenses:
             print("You have no expenses!")
