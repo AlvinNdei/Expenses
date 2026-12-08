@@ -4,8 +4,7 @@
    P-local storage from the first if statement
 3. view the total spending(print the expense list)
 4. check the remaining balance(income minus the expense)
-5. The program should check whether the sum of expenses exceed the income and inform the user. STILL A P 
+5. The program should check whether the sum of expenses exceed the income and inform the user. STILL A P
+6. Function to delete an expense
 
-
-
-5. exit the application
+7. exit the application
