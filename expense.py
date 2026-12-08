@@ -27,11 +27,11 @@ while True:
             exp()
         except NameError:
             print("Expenses not available")
-        print(f"Your balance is: {bal()}")
+        print(f"Your balance is: {balance}")
     elif choice =="3":
         if not expenses:
             print("You have no expenses!")
-            print(f"Your balance is: {balance}")
+            print(f"Your balance is: {income}")
         else:
             print(f"Your spendings are as follows: {expenses}")
             total=sum(expenses)
